@@ -24,3 +24,52 @@ input {
   padding: 8px 24px;
   width: 400px;
 }
+
+/* Solution */
+
+body{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: #eee;
+  
+}
+
+.left-links,
+.right-links{
+  display: flex;
+  gap:10px;
+  padding: 0;
+  margin: 0;
+  
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+button,
+.buttons {
+  padding: 10px;
+}
+
+a {
+  text-decoration: none;
+  color: #797979;
+}
+li {
+    list-style-type: none;
+}
